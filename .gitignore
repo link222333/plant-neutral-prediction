@@ -25,3 +25,6 @@ strong_vcf/
 # 系统文件
 .DS_Store
 Thumbs.db
+
+# 日志
+*.log
