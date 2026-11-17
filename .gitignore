@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 模拟与中间数据
+*.ms
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+neutral_ms/
+neutral_vcf/
+weak_ms/
+weak_vcf/
+strong_ms/
+strong_vcf/
+
+# 特征、模型与输出产物
+*.npy
+*.npz
+*.h5
+*.keras
+*.png
+*.csv
+
+# 系统文件
+.DS_Store
+Thumbs.db
